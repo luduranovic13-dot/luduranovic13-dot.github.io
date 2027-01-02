@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="cnr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cjenovnik — Salon Manager</title>
+    <meta name="description" content="Cjenovnik aplikacije Salon Manager — Osnovni 12 €/mj, Pro 25 €/mj, 30 dana besplatno, doplate WhatsApp poruka. Plaćanje preko Creem-a." />
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href="https://salonmanager13.com/cjenovnik" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+  :root { --bg:#150e12; --kartica:#1f151b; --tekst:#f8f1e7; --priguseno:#b8a6af; --zlato:#d9b787; --linija:rgba(217,183,135,.22); }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin:0; background:var(--bg); color:var(--tekst); font-family:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
+    font-size:16px; line-height:1.65; background-image:
+      radial-gradient(900px 500px at 15% -10%, rgba(217,183,135,.10), transparent 60%),
+      radial-gradient(700px 400px at 100% 0%, rgba(176,90,120,.12), transparent 60%); }
+  a { color:var(--zlato); }
+  .vrh { position:sticky; top:0; z-index:5; display:flex; align-items:center; justify-content:space-between; gap:16px;
+    padding:14px clamp(16px,4vw,40px); background:rgba(21,14,18,.9); backdrop-filter:blur(10px); border-bottom:1px solid var(--linija); }
+  .logo { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--tekst); }
+  .logo .znake { display:inline-grid; place-items:center; width:34px; height:34px; border-radius:10px; border:1px solid var(--zlato);
+    color:var(--zlato); font-family:'Cormorant Garamond',Georgia,serif; font-weight:700; font-size:15px; letter-spacing:.5px; }
+  .logo .ime { font-family:'Cormorant Garamond',Georgia,serif; font-size:19px; font-weight:600; letter-spacing:2.5px; }
+  .nav { display:flex; align-items:center; gap:clamp(10px,2vw,22px); flex-wrap:wrap; justify-content:flex-end; }
+  .nav a { color:var(--priguseno); text-decoration:none; font-size:13.5px; font-weight:600; letter-spacing:.3px; }
+  .nav a:hover { color:var(--zlato); }
+  .nav a.dugme { color:#1a1116; padding:9px 16px; border-radius:999px; font-size:13px; font-weight:800;
+    background:linear-gradient(135deg,#f0d9b5,#c99b62); }
+  main { max-width:880px; margin:0 auto; padding:clamp(28px,5vw,56px) clamp(16px,4vw,28px) 56px; }
+  .znak { margin:0 0 10px; color:var(--zlato); font-size:11.5px; font-weight:700; letter-spacing:2.4px; text-transform:uppercase; }
+  h1 { margin:0 0 26px; font-family:'Cormorant Garamond',Georgia,serif; font-weight:500; font-size:clamp(36px,6vw,54px); line-height:1.05; }
+  .kartica { background:var(--kartica); border:1px solid var(--linija); border-radius:20px; padding:clamp(18px,3.4vw,34px); }
+  .en { margin:0 0 22px; padding:18px 20px; border-radius:16px; border:1px dashed var(--linija); background:rgba(217,183,135,.05); }
+  .en h2 { margin:0 0 8px; font-family:'Manrope',sans-serif; font-size:12px; letter-spacing:1.8px; text-transform:uppercase; color:var(--zlato); }
+  .en p { margin:8px 0; font-size:14px; color:#e6d9de; }
+  .en ul { margin:8px 0 0; padding-left:20px; font-size:14px; color:#e6d9de; }
+  .en li { margin:4px 0; }
+  .tekst h3 { margin:28px 0 8px; font-family:'Cormorant Garamond',Georgia,serif; font-weight:600; font-size:24px; color:var(--zlato); }
+  .tekst p { margin:8px 0; font-size:15px; color:#e6d9de; }
+  .tekst ul, .tekst ol { margin:8px 0; padding-left:22px; color:#e6d9de; font-size:15px; }
+  .tekst li { margin:5px 0; }
+  .tekst b { color:var(--tekst); }
+  .uvod { margin:0 0 18px; font-size:15px; color:#e6d9de; }
+  .planovi { display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); margin:0 0 8px; }
+  .plan { border:1px solid var(--linija); border-radius:18px; padding:20px; background:rgba(255,255,255,.02); display:flex; flex-direction:column; }
+  .plan.pro { border-color:var(--zlato); box-shadow:0 0 0 1px rgba(217,183,135,.25), 0 18px 40px -24px rgba(217,183,135,.45); }
+  .plan h3 { margin:0 0 6px; font-family:'Cormorant Garamond',Georgia,serif; font-size:30px; font-weight:600; color:var(--tekst); }
+  .cijena { display:flex; align-items:baseline; gap:6px; }
+  .cijena b { font-size:32px; font-weight:800; }
+  .cijena span { color:var(--priguseno); font-size:13.5px; }
+  .godisnja { min-height:20px; color:var(--priguseno); font-size:12.5px; margin:2px 0 12px; }
+  .plan ul { list-style:none; padding:0; margin:0 0 16px; display:grid; gap:6px; font-size:13.5px; color:#e6d9de; }
+  .plan li.nema { color:#7d6c74; }
+  .dugme { display:inline-flex; justify-content:center; align-items:center; text-decoration:none; padding:11px 18px; border-radius:999px;
+    font-weight:800; font-size:13.5px; color:#1a1116; background:linear-gradient(135deg,#f0d9b5,#c99b62); margin-top:auto; }
+  .dugme.sporedno { background:transparent; color:var(--zlato); border:1px solid var(--linija); }
+  .cta { display:flex; flex-wrap:wrap; gap:12px; margin:30px 0 0; }
+  footer { border-top:1px solid var(--linija); padding:26px clamp(16px,4vw,40px) 36px; color:var(--priguseno); font-size:12.5px; }
+  footer .flinkovi { display:flex; flex-wrap:wrap; gap:8px 18px; max-width:880px; margin:0 auto 12px; }
+  footer .flinkovi a { color:var(--priguseno); text-decoration:none; font-weight:600; }
+  footer .flinkovi a:hover { color:var(--zlato); }
+  footer p { max-width:880px; margin:6px auto; }
+  footer a { color:var(--zlato); }
+  @media (max-width:640px) { .nav a:not(.dugme) { font-size:12.5px; } .logo .ime { letter-spacing:1.4px; font-size:16px; } }
+</style>
+  </head>
+  <body>
+    <header class="vrh">
+      <a class="logo" href="/"><span class="znake">SM</span><span class="ime">SALON MANAGER</span></a>
+      <nav class="nav" aria-label="Navigacija">
+        <a href="/cjenovnik">Cjenovnik</a>
+        <a href="/uslovi">Uslovi</a>
+        <a href="/privatnost">Privatnost</a>
+        <a href="/povrat">Povrat</a>
+        <a class="dugme" href="/#/registracija">Probaj besplatno</a>
+      </nav>
+    </header>
+    <main>
+      <p class="znak">Salon Manager · BEAUTY LU DOO Bar · Crna Gora</p>
+      <h1>Cjenovnik</h1>
+      <div class="kartica">
+        <section class="en" lang="en">
+          <h2>Summary in English</h2>
+          
+    <p><b>Salon Manager</b> is a web application for beauty salons (hair, nails, makeup, skincare, massage):
+    appointments and online booking, client records, services and material consumption, inspection paperwork
+    with expiry reminders, daily revenue and expenses, vouchers, reports and an AI assistant.</p>
+    <p>All prices are in euros (EUR). VAT is calculated by Creem at checkout based on the buyer&rsquo;s country.
+    Payment is processed by <b>Creem</b> (creem.io, operated by Armitage Labs O&Uuml;, Estonia), which acts as Merchant of Record
+    and sends the invoice.</p>
+    <ul>
+      <li><b>Osnovni (Basic)</b> — &euro;12 per month or &euro;120 per year:
+      up to 2 staff accounts, 200 WhatsApp messages per month, appointments and public booking link,
+      clients, services, materials, paperwork and legal reminders, daily revenue and expenses, vouchers, packages, campaigns, AI assistant.</li>
+      <li><b>Pro</b> — &euro;25 per month or &euro;250 per year:
+      unlimited staff accounts, 1000 WhatsApp messages per month, reports (per staff member, service and client),
+      accounting access for your bookkeeper, material orders (PDF), staff commissions.</li>
+      <li><b>WhatsApp message top-ups</b> (valid until the end of the month in which they are purchased):
+      200 messages &euro;3 &middot; 500 messages &euro;6 &middot; 1000 messages &euro;10.</li>
+    </ul>
+    <p><b>30-day free trial</b> with all Pro features — no card required. After the trial the subscription is billed
+    monthly or yearly and renews automatically until cancelled. You can cancel at any time. Refunds are available within
+    14 days of purchase (see Refund Policy). Contact: info@salonmanager13.com.</p>
+        </section>
+        <article class="tekst">
+    <p class="uvod">Probni period: <b>30 dana besplatno</b> — sve Pro funkcije, bez kartice.
+    Poslije probe plaćaš paket koji izabereš; možeš ga otkazati u svakom trenutku.</p>
+    <div class="planovi">
+      <div class="plan">
+        <h3>Osnovni</h3>
+        <div class="cijena"><b>12 €</b><span>/ mjesec</span></div>
+        <div class="godisnja">ili 120 € godišnje (2 mjeseca gratis)</div>
+        <ul>
+          <li>✓ 200 WhatsApp poruka mjesečno</li><li>✓ 2 radnika</li><li>✓ Termini, link za zakazivanje i klijenti</li><li>✓ Papiri, zakonik i opomene</li><li>✓ Materijali i potrošnja</li><li>✓ Pazari i rashodi</li><li>✓ Vaučeri, paketi i kampanje</li><li>✓ AI asistent</li>
+          <li class="nema">— Izvještaji (po radniku, usluzi, klijentkinjama)</li><li class="nema">— Knjigovodstvo i pristup za knjigovođu</li><li class="nema">— Porudžbine materijala (PDF)</li><li class="nema">— Komisije radnika</li>
+        </ul>
+        <a class="dugme" href="/#/registracija">Registruj se</a>
+      </div>
+      <div class="plan pro">
+        <h3>Pro</h3>
+        <div class="cijena"><b>25 €</b><span>/ mjesec</span></div>
+        <div class="godisnja">ili 250 € godišnje (2 mjeseca gratis)</div>
+        <ul>
+          <li>✓ 1000 WhatsApp poruka mjesečno</li><li>✓ Neograničen broj radnika</li><li>✓ Termini, link za zakazivanje i klijenti</li><li>✓ Papiri, zakonik i opomene</li><li>✓ Materijali i potrošnja</li><li>✓ Pazari i rashodi</li><li>✓ Vaučeri, paketi i kampanje</li><li>✓ AI asistent</li>
+          <li class="">✓ Izvještaji (po radniku, usluzi, klijentkinjama)</li><li class="">✓ Knjigovodstvo i pristup za knjigovođu</li><li class="">✓ Porudžbine materijala (PDF)</li><li class="">✓ Komisije radnika</li>
+        </ul>
+        <a class="dugme" href="/#/registracija">Registruj se</a>
+      </div></div>
+    <h3>Doplate WhatsApp poruka</h3>
+    <p>Dodatne poruke važe do kraja mjeseca u kojem su kupljene (1 termin = 2 poruke — potvrda i zahvalnica):</p>
+    <ul><li><b>200</b> poruka — <b>3 €</b></li><li><b>500</b> poruka — <b>6 €</b></li><li><b>1000</b> poruka — <b>10 €</b></li></ul>
+    <h3>Plaćanje</h3>
+    <p>Cijene su u eurima (€) i ne uključuju PDV ako ga Creem obračuna prema zemlji kupca. Plaćanje ide preko
+    Creem-a (creem.io) — karticom; Creem je prodavac (Merchant of Record) i šalje račun na email.
+    Pretplata se automatski obnavlja dok je ne otkažeš.</p>
+    <p>Detalji: <a href="/uslovi">Uslovi korišćenja</a> · <a href="/povrat">Politika povrata i otkazivanja</a> ·
+    <a href="/privatnost">Politika privatnosti</a></p></article>
+      </div>
+      <div class="cta">
+        <a class="dugme" href="/#/registracija">Napravi nalog besplatno (30 dana)</a>
+        <a class="dugme sporedno" href="/">Otvori aplikaciju</a>
+      </div>
+    </main>
+    <footer>
+      <div class="flinkovi">
+        <a href="/">Aplikacija</a>
+        <a href="/cjenovnik">Cjenovnik</a>
+        <a href="/uslovi">Uslovi korišćenja</a>
+        <a href="/privatnost">Politika privatnosti</a>
+        <a href="/povrat">Politika povrata</a>
+        <a href="/#/demo">Demo salon</a>
+      </div>
+      <p>„BEAUTY LU" DRUŠTVO SA OGRANIČENOM ODGOVORNOŠĆU BAR · Rista Lekića d12, 85000 Bar, Crna Gora · <a href="mailto:info@salonmanager13.com">info@salonmanager13.com</a></p>
+      <p>© 2027 Salon Manager · Sva prava zadržana.</p>
+    </footer>
+  </body>
+</html>

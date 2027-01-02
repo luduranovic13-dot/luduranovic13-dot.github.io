@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="cnr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Politika povrata i otkazivanja — Salon Manager</title>
+    <meta name="description" content="Politika povrata i otkazivanja pretplate Salon Manager — 30 dana probno, otkazivanje u svakom trenutku, povraćaj u roku od 14 dana." />
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href="https://salonmanager13.com/povrat" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+  :root { --bg:#150e12; --kartica:#1f151b; --tekst:#f8f1e7; --priguseno:#b8a6af; --zlato:#d9b787; --linija:rgba(217,183,135,.22); }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin:0; background:var(--bg); color:var(--tekst); font-family:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
+    font-size:16px; line-height:1.65; background-image:
+      radial-gradient(900px 500px at 15% -10%, rgba(217,183,135,.10), transparent 60%),
+      radial-gradient(700px 400px at 100% 0%, rgba(176,90,120,.12), transparent 60%); }
+  a { color:var(--zlato); }
+  .vrh { position:sticky; top:0; z-index:5; display:flex; align-items:center; justify-content:space-between; gap:16px;
+    padding:14px clamp(16px,4vw,40px); background:rgba(21,14,18,.9); backdrop-filter:blur(10px); border-bottom:1px solid var(--linija); }
+  .logo { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--tekst); }
+  .logo .znake { display:inline-grid; place-items:center; width:34px; height:34px; border-radius:10px; border:1px solid var(--zlato);
+    color:var(--zlato); font-family:'Cormorant Garamond',Georgia,serif; font-weight:700; font-size:15px; letter-spacing:.5px; }
+  .logo .ime { font-family:'Cormorant Garamond',Georgia,serif; font-size:19px; font-weight:600; letter-spacing:2.5px; }
+  .nav { display:flex; align-items:center; gap:clamp(10px,2vw,22px); flex-wrap:wrap; justify-content:flex-end; }
+  .nav a { color:var(--priguseno); text-decoration:none; font-size:13.5px; font-weight:600; letter-spacing:.3px; }
+  .nav a:hover { color:var(--zlato); }
+  .nav a.dugme { color:#1a1116; padding:9px 16px; border-radius:999px; font-size:13px; font-weight:800;
+    background:linear-gradient(135deg,#f0d9b5,#c99b62); }
+  main { max-width:880px; margin:0 auto; padding:clamp(28px,5vw,56px) clamp(16px,4vw,28px) 56px; }
+  .znak { margin:0 0 10px; color:var(--zlato); font-size:11.5px; font-weight:700; letter-spacing:2.4px; text-transform:uppercase; }
+  h1 { margin:0 0 26px; font-family:'Cormorant Garamond',Georgia,serif; font-weight:500; font-size:clamp(36px,6vw,54px); line-height:1.05; }
+  .kartica { background:var(--kartica); border:1px solid var(--linija); border-radius:20px; padding:clamp(18px,3.4vw,34px); }
+  .en { margin:0 0 22px; padding:18px 20px; border-radius:16px; border:1px dashed var(--linija); background:rgba(217,183,135,.05); }
+  .en h2 { margin:0 0 8px; font-family:'Manrope',sans-serif; font-size:12px; letter-spacing:1.8px; text-transform:uppercase; color:var(--zlato); }
+  .en p { margin:8px 0; font-size:14px; color:#e6d9de; }
+  .en ul { margin:8px 0 0; padding-left:20px; font-size:14px; color:#e6d9de; }
+  .en li { margin:4px 0; }
+  .tekst h3 { margin:28px 0 8px; font-family:'Cormorant Garamond',Georgia,serif; font-weight:600; font-size:24px; color:var(--zlato); }
+  .tekst p { margin:8px 0; font-size:15px; color:#e6d9de; }
+  .tekst ul, .tekst ol { margin:8px 0; padding-left:22px; color:#e6d9de; font-size:15px; }
+  .tekst li { margin:5px 0; }
+  .tekst b { color:var(--tekst); }
+  .uvod { margin:0 0 18px; font-size:15px; color:#e6d9de; }
+  .planovi { display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); margin:0 0 8px; }
+  .plan { border:1px solid var(--linija); border-radius:18px; padding:20px; background:rgba(255,255,255,.02); display:flex; flex-direction:column; }
+  .plan.pro { border-color:var(--zlato); box-shadow:0 0 0 1px rgba(217,183,135,.25), 0 18px 40px -24px rgba(217,183,135,.45); }
+  .plan h3 { margin:0 0 6px; font-family:'Cormorant Garamond',Georgia,serif; font-size:30px; font-weight:600; color:var(--tekst); }
+  .cijena { display:flex; align-items:baseline; gap:6px; }
+  .cijena b { font-size:32px; font-weight:800; }
+  .cijena span { color:var(--priguseno); font-size:13.5px; }
+  .godisnja { min-height:20px; color:var(--priguseno); font-size:12.5px; margin:2px 0 12px; }
+  .plan ul { list-style:none; padding:0; margin:0 0 16px; display:grid; gap:6px; font-size:13.5px; color:#e6d9de; }
+  .plan li.nema { color:#7d6c74; }
+  .dugme { display:inline-flex; justify-content:center; align-items:center; text-decoration:none; padding:11px 18px; border-radius:999px;
+    font-weight:800; font-size:13.5px; color:#1a1116; background:linear-gradient(135deg,#f0d9b5,#c99b62); margin-top:auto; }
+  .dugme.sporedno { background:transparent; color:var(--zlato); border:1px solid var(--linija); }
+  .cta { display:flex; flex-wrap:wrap; gap:12px; margin:30px 0 0; }
+  footer { border-top:1px solid var(--linija); padding:26px clamp(16px,4vw,40px) 36px; color:var(--priguseno); font-size:12.5px; }
+  footer .flinkovi { display:flex; flex-wrap:wrap; gap:8px 18px; max-width:880px; margin:0 auto 12px; }
+  footer .flinkovi a { color:var(--priguseno); text-decoration:none; font-weight:600; }
+  footer .flinkovi a:hover { color:var(--zlato); }
+  footer p { max-width:880px; margin:6px auto; }
+  footer a { color:var(--zlato); }
+  @media (max-width:640px) { .nav a:not(.dugme) { font-size:12.5px; } .logo .ime { letter-spacing:1.4px; font-size:16px; } }
+</style>
+  </head>
+  <body>
+    <header class="vrh">
+      <a class="logo" href="/"><span class="znake">SM</span><span class="ime">SALON MANAGER</span></a>
+      <nav class="nav" aria-label="Navigacija">
+        <a href="/cjenovnik">Cjenovnik</a>
+        <a href="/uslovi">Uslovi</a>
+        <a href="/privatnost">Privatnost</a>
+        <a href="/povrat">Povrat</a>
+        <a class="dugme" href="/#/registracija">Probaj besplatno</a>
+      </nav>
+    </header>
+    <main>
+      <p class="znak">Salon Manager · BEAUTY LU DOO Bar · Crna Gora</p>
+      <h1>Politika povrata i otkazivanja</h1>
+      <div class="kartica">
+        <section class="en" lang="en">
+          <h2>Summary in English</h2>
+          
+    <p>This Refund and Cancellation Policy applies to subscriptions and WhatsApp message top-ups purchased through Creem (creem.io).</p>
+    <ul>
+      <li><b>30-day free trial</b> — no charge, no card needed.</li>
+      <li><b>Subscriptions</b> (monthly or yearly) are charged in advance and renew automatically until cancelled. You can cancel at any time
+      in the app or through Creem; access continues until the end of the paid period.</li>
+      <li><b>14-day money-back guarantee</b> — if you are not satisfied, email info@salonmanager13.com within 14 days of the purchase and we refund the payment.</li>
+      <li><b>WhatsApp message top-ups</b> are valid until the end of the month in which they are purchased; unused top-ups are not refundable,
+      except in cases of duplicate or incorrect charges.</li>
+      <li><b>Incorrect or duplicate charges</b> are refunded in full.</li>
+    </ul>
+        </section>
+        <article class="tekst"><p><b>Politika povrata i otkazivanja — Salon Manager, verzija 1.0 · decembar 2026.</b></p><h3>1. Probni period (30 dana)</h3><p>Svaki novi salon dobija 30 dana besplatne probe sa svim Pro funkcijama. Proba ne traži karticu i ne naplaćuje se.</p><h3>2. Pretplata (mjesečna ili godišnja)</h3><p>Pretplata se plaća unaprijed karticom preko Creem-a — Creem je prodavac (merchant of record) i izdaje račun. Pretplata se automatski obnavlja na kraju perioda (mjesec ili godina) dok je ne otkažeš.</p><h3>3. Otkazivanje</h3><p>Pretplatu možeš otkazati u svakom trenutku u aplikaciji (Profil → „Upravljaj pretplatom“) ili nam pisati na info@salonmanager13.com. Poslije otkazivanja pretplata važi do kraja već plaćenog perioda — ne obnavlja se i ne naplaćuje ponovo. Za tekući period se ne vrši povraćaj novca, osim u slučaju iz tačke 4.</p><h3>4. Povraćaj novca (14 dana)</h3><p>Ako u roku od 14 dana od prve uplate (ili od automatskog obnavljanja) smatraš da usluga nije ono što si očekivao/la — javi nam na info@salonmanager13.com i vraćamo uplatu u cijelosti, bez pitanja. Povraćaj ide na isti način plaćanja kojim je uplata izvršena, u roku do 14 dana.</p><h3>5. Doplata WhatsApp poruka</h3><p>Doplate poruka su jednokratne uplate i važe do kraja mjeseca u kojem su kupljene. Neiskorišćene poruke se ne prenose u naredni mjesec. Ako je doplata naplaćena a nije evidentirana u aplikaciji — javi nam, vraćamo novac ili dodajemo poruke.</p><h3>6. Pogrešna ili dupla naplata</h3><p>Ako primijetiš duplu naplatu ili naplatu koju nijesi napravio/la — javi nam na info@salonmanager13.com. Takve uplate vraćamo u cijelosti.</p><h3>7. Kako se traži povraćaj</h3><p>Pošalji mejl na info@salonmanager13.com sa emailom naloga i datumom uplate (ili brojem računa iz Creem mejla). Odgovaramo u roku od 2 radna dana.</p><h3>8. Promjene i pitanja</h3><p>Za svako pitanje o naplati, otkazivanju ili povraćaju piši nam na info@salonmanager13.com.</p></article>
+      </div>
+      <div class="cta">
+        <a class="dugme" href="/#/registracija">Napravi nalog besplatno (30 dana)</a>
+        <a class="dugme sporedno" href="/">Otvori aplikaciju</a>
+      </div>
+    </main>
+    <footer>
+      <div class="flinkovi">
+        <a href="/">Aplikacija</a>
+        <a href="/cjenovnik">Cjenovnik</a>
+        <a href="/uslovi">Uslovi korišćenja</a>
+        <a href="/privatnost">Politika privatnosti</a>
+        <a href="/povrat">Politika povrata</a>
+        <a href="/#/demo">Demo salon</a>
+      </div>
+      <p>„BEAUTY LU" DRUŠTVO SA OGRANIČENOM ODGOVORNOŠĆU BAR · Rista Lekića d12, 85000 Bar, Crna Gora · <a href="mailto:info@salonmanager13.com">info@salonmanager13.com</a></p>
+      <p>© 2027 Salon Manager · Sva prava zadržana.</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="cnr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Politika privatnosti — Salon Manager</title>
+    <meta name="description" content="Politika privatnosti aplikacije Salon Manager — koji se podaci obrađuju, kod koga se čuvaju i koja su prava korisnika." />
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href="https://salonmanager13.com/privatnost" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+  :root { --bg:#150e12; --kartica:#1f151b; --tekst:#f8f1e7; --priguseno:#b8a6af; --zlato:#d9b787; --linija:rgba(217,183,135,.22); }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin:0; background:var(--bg); color:var(--tekst); font-family:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
+    font-size:16px; line-height:1.65; background-image:
+      radial-gradient(900px 500px at 15% -10%, rgba(217,183,135,.10), transparent 60%),
+      radial-gradient(700px 400px at 100% 0%, rgba(176,90,120,.12), transparent 60%); }
+  a { color:var(--zlato); }
+  .vrh { position:sticky; top:0; z-index:5; display:flex; align-items:center; justify-content:space-between; gap:16px;
+    padding:14px clamp(16px,4vw,40px); background:rgba(21,14,18,.9); backdrop-filter:blur(10px); border-bottom:1px solid var(--linija); }
+  .logo { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--tekst); }
+  .logo .znake { display:inline-grid; place-items:center; width:34px; height:34px; border-radius:10px; border:1px solid var(--zlato);
+    color:var(--zlato); font-family:'Cormorant Garamond',Georgia,serif; font-weight:700; font-size:15px; letter-spacing:.5px; }
+  .logo .ime { font-family:'Cormorant Garamond',Georgia,serif; font-size:19px; font-weight:600; letter-spacing:2.5px; }
+  .nav { display:flex; align-items:center; gap:clamp(10px,2vw,22px); flex-wrap:wrap; justify-content:flex-end; }
+  .nav a { color:var(--priguseno); text-decoration:none; font-size:13.5px; font-weight:600; letter-spacing:.3px; }
+  .nav a:hover { color:var(--zlato); }
+  .nav a.dugme { color:#1a1116; padding:9px 16px; border-radius:999px; font-size:13px; font-weight:800;
+    background:linear-gradient(135deg,#f0d9b5,#c99b62); }
+  main { max-width:880px; margin:0 auto; padding:clamp(28px,5vw,56px) clamp(16px,4vw,28px) 56px; }
+  .znak { margin:0 0 10px; color:var(--zlato); font-size:11.5px; font-weight:700; letter-spacing:2.4px; text-transform:uppercase; }
+  h1 { margin:0 0 26px; font-family:'Cormorant Garamond',Georgia,serif; font-weight:500; font-size:clamp(36px,6vw,54px); line-height:1.05; }
+  .kartica { background:var(--kartica); border:1px solid var(--linija); border-radius:20px; padding:clamp(18px,3.4vw,34px); }
+  .en { margin:0 0 22px; padding:18px 20px; border-radius:16px; border:1px dashed var(--linija); background:rgba(217,183,135,.05); }
+  .en h2 { margin:0 0 8px; font-family:'Manrope',sans-serif; font-size:12px; letter-spacing:1.8px; text-transform:uppercase; color:var(--zlato); }
+  .en p { margin:8px 0; font-size:14px; color:#e6d9de; }
+  .en ul { margin:8px 0 0; padding-left:20px; font-size:14px; color:#e6d9de; }
+  .en li { margin:4px 0; }
+  .tekst h3 { margin:28px 0 8px; font-family:'Cormorant Garamond',Georgia,serif; font-weight:600; font-size:24px; color:var(--zlato); }
+  .tekst p { margin:8px 0; font-size:15px; color:#e6d9de; }
+  .tekst ul, .tekst ol { margin:8px 0; padding-left:22px; color:#e6d9de; font-size:15px; }
+  .tekst li { margin:5px 0; }
+  .tekst b { color:var(--tekst); }
+  .uvod { margin:0 0 18px; font-size:15px; color:#e6d9de; }
+  .planovi { display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); margin:0 0 8px; }
+  .plan { border:1px solid var(--linija); border-radius:18px; padding:20px; background:rgba(255,255,255,.02); display:flex; flex-direction:column; }
+  .plan.pro { border-color:var(--zlato); box-shadow:0 0 0 1px rgba(217,183,135,.25), 0 18px 40px -24px rgba(217,183,135,.45); }
+  .plan h3 { margin:0 0 6px; font-family:'Cormorant Garamond',Georgia,serif; font-size:30px; font-weight:600; color:var(--tekst); }
+  .cijena { display:flex; align-items:baseline; gap:6px; }
+  .cijena b { font-size:32px; font-weight:800; }
+  .cijena span { color:var(--priguseno); font-size:13.5px; }
+  .godisnja { min-height:20px; color:var(--priguseno); font-size:12.5px; margin:2px 0 12px; }
+  .plan ul { list-style:none; padding:0; margin:0 0 16px; display:grid; gap:6px; font-size:13.5px; color:#e6d9de; }
+  .plan li.nema { color:#7d6c74; }
+  .dugme { display:inline-flex; justify-content:center; align-items:center; text-decoration:none; padding:11px 18px; border-radius:999px;
+    font-weight:800; font-size:13.5px; color:#1a1116; background:linear-gradient(135deg,#f0d9b5,#c99b62); margin-top:auto; }
+  .dugme.sporedno { background:transparent; color:var(--zlato); border:1px solid var(--linija); }
+  .cta { display:flex; flex-wrap:wrap; gap:12px; margin:30px 0 0; }
+  footer { border-top:1px solid var(--linija); padding:26px clamp(16px,4vw,40px) 36px; color:var(--priguseno); font-size:12.5px; }
+  footer .flinkovi { display:flex; flex-wrap:wrap; gap:8px 18px; max-width:880px; margin:0 auto 12px; }
+  footer .flinkovi a { color:var(--priguseno); text-decoration:none; font-weight:600; }
+  footer .flinkovi a:hover { color:var(--zlato); }
+  footer p { max-width:880px; margin:6px auto; }
+  footer a { color:var(--zlato); }
+  @media (max-width:640px) { .nav a:not(.dugme) { font-size:12.5px; } .logo .ime { letter-spacing:1.4px; font-size:16px; } }
+</style>
+  </head>
+  <body>
+    <header class="vrh">
+      <a class="logo" href="/"><span class="znake">SM</span><span class="ime">SALON MANAGER</span></a>
+      <nav class="nav" aria-label="Navigacija">
+        <a href="/cjenovnik">Cjenovnik</a>
+        <a href="/uslovi">Uslovi</a>
+        <a href="/privatnost">Privatnost</a>
+        <a href="/povrat">Povrat</a>
+        <a class="dugme" href="/#/registracija">Probaj besplatno</a>
+      </nav>
+    </header>
+    <main>
+      <p class="znak">Salon Manager · BEAUTY LU DOO Bar · Crna Gora</p>
+      <h1>Politika privatnosti</h1>
+      <div class="kartica">
+        <section class="en" lang="en">
+          <h2>Summary in English</h2>
+          
+    <p>&ldquo;Salon Manager&rdquo; is operated by <b>BEAUTY LU DOO BAR</b>, Rista Lekića d12, 85000 Bar, Crna Gora. This policy explains how we handle personal data.</p>
+    <ul>
+      <li><b>Two kinds of data:</b> the salon&rsquo;s account data (salon name, email, staff accounts) and the salon&rsquo;s client records
+      entered by the salon. For client records the salon is the data controller and Salon Manager is the data processor (DPA is part of the Terms).</li>
+      <li><b>Purpose:</b> providing the service — appointments, client records, paperwork, reports, WhatsApp messages to clients and the AI assistant.</li>
+      <li><b>Sub-processors:</b> Supabase (database), GitHub Pages (site hosting), Brevo (email), Meta (WhatsApp), Creem (payments),
+      Cloudflare (captcha), Sentry (error reports).</li>
+      <li><b>No selling</b> of personal data. Data is kept while the account is active; salons can export or delete their data at any time.</li>
+      <li><b>Rights:</b> access, rectification, erasure, restriction, portability and objection — contact info@salonmanager13.com.</li>
+    </ul>
+        </section>
+        <article class="tekst"><p><b>Politika privatnosti — Salon Manager, verzija 1.0 · decembar 2026.</b></p><h3>1. Ko upravlja aplikacijom</h3><p>„Salon Manager&quot; je aplikacija za salone ljepote. Pruža je <b>„BEAUTY LU&quot; DRUŠTVO SA OGRANIČENOM ODGOVORNOŠĆU BAR</b>, Rista Lekića d12, 85000 Bar, Crna Gora (u daljem tekstu: „mi&quot;). Kontakt za pitanja o podacima: <b>info@salonmanager13.com</b>. Ova politika objašnjava koje podatke aplikacija obrađuje, zašto i kakva prava imaš.</p><h3>2. Dvije vrste podataka</h3><ul><li><b>Podaci naloga salona</b> — email i lozinka (lozinka se čuva samo kao kriptografski heš, mi je ne vidimo), ime salona, djelatnosti, država i grad, šifre i smjene radnika, kao i sav sadržaj koji salon unese (usluge, termini, klijenti, materijali, pazari, dokumenti/slike papirologije, poruke podršci). Za ove podatke rukovalac je vlasnik salona, a mi smo obrađivač.</li><li><b>Podaci klijenata salona</b> — ime i prezime, telefon, email (ako ga klijent ostavi), rođendan, napomene o alergijama/osjetljivosti, formula boja, fotografije radova i istorija dolazaka. Ove podatke u aplikaciju unosi salon i za njih je <b>rukovalac salon</b>, a mi ih obrađujemo isključivo po uputstvima salona (vidi „Obrada podataka (DPA)&quot;). Klijent svoja prava ostvaruje prvenstveno preko salona.</li></ul><h3>3. Zašto obrađujemo podatke</h3><ul><li>da omogućimo rad aplikacije: prijava, termini, klijenti, materijali, papirologija, izvještaji;</li><li>online zakazivanje: kad klijent rezerviše termin preko linka salona, šaljemo mu potvrdu i podsjetnik mejlom (ako je ostavio email);</li><li>WhatsApp obavještenja: kad salon uključi WhatsApp poruke, na broj telefona klijenta šaljemo potvrdu rezervacije i zahvalnicu sa linkom za ocjenu (poruke idu preko WhatsApp Cloud API-ja, Meta);</li><li>sigurnost: provjera da nisi robot (Cloudflare Turnstile), zaštita naloga (2FA), sprečavanje zloupotreba;</li><li>komunikacija sa korisnicima: odgovori na poruke podrške, obavještenja o radu usluge;</li><li>push obavještenja na telefon: ako ih uključiš, čuvamo tehničku pretplatu uređaja (token) da bismo ti poslali obavještenje (nova rezervacija, poruka podrške, termin za sat vremena); token brišemo kad isključiš obavještenja ili obrišeš nalog;</li><li>zakonske obaveze: čuvanje evidencija o nalozima i uplatama (kad naplata bude aktivna).</li></ul><h3>4. Pravni osnov</h3><p>Podatke obrađujemo: po ugovoru (pružanje usluge), po uputstvima salona (podaci klijenata), na osnovu zakonske obaveze i na osnovu našeg legitimnog interesa da usluga bude sigurna. Kod podataka klijenata salona koji se odnose na zdravlje (alergije), salon je dužan da obezbijedi odgovarajući osnov i saglasnost klijenta.</p><h3>5. Kome se podaci povjeravaju (podobrađivači)</h3><ul><li><b>Supabase</b> — baza podataka i skladište slika (serveri u EU / Frankfurt);</li><li><b>GitHub Pages</b> — hosting same aplikacije (statični fajlovi, bez pristupa bazi);</li><li><b>Brevo</b> — slanje transakcionih mejlova (potvrde, podsjetnici, potvrda emaila) — kad je mejl uključen;</li><li><b>Creem (Armitage Labs OÜ, Estonija)</b> — obrada kartičnog plaćanja pretplate i dopuna (kad je naplata uključena) i izdavanje računa;</li><li><b>Cloudflare</b> — Turnstile provjera „da nisi robot&quot; — kad je uključena.</li><li><b>Meta (WhatsApp Cloud API)</b> — dostava WhatsApp poruka na broj klijenta — kad su WhatsApp poruke uključene.</li><li><b>Sentry</b> — tehničko evidentiranje grešaka aplikacije radi ispravljanja (naziv ekrana, opis greške i tip uređaja; ne šalju se namjerno podaci klijenata) — kad je nadzor uključen.</li><li><b>servisi za push obavještenja preglednika (Google, Apple, Mozilla)</b> — samo tehnička dostava obavještenja na telefon, kad su obavještenja uključena.</li></ul><p>Podatke ne prodajemo i ne dijelimo u marketinške svrhe. Ne koristimo oglašivačke mreže ni alate za praćenje.</p><h3>6. Gdje i koliko dugo se čuvaju</h3><p>Podaci se čuvaju kod navedenih podobrađivača dok postoji nalog salona. Kad salon obriše nalog, brišu se i njegovi podaci i slike, osim onoga što zakon nalaže da se čuva (npr. evidencije o uplatama). Snimci sigurnosne kopije (backup) čuvaju se najviše 30 dana i koriste se isključivo za oporavak podataka.</p><h3>7. Kolačići i lokalni podaci</h3><p>Aplikacija nema reklamne kolačiće. U tvom pregledniku čuva se sesija prijave (da te ne mora ponovo prijavljivati) i nekoliko sitnih podešavanja (npr. da li si sakrio/la baner za instalaciju). To ne napušta tvoj uređaj.</p><h3>8. Tvoja prava</h3><p>Ako imaš nalog salona, možeš da: pristupiš svojim podacima i preuzmeš ih („Preuzmi podatke&quot;), ispraviš ih, obrišeš nalog i sve podatke („Obriši nalog i sve podatke&quot;), ograničiš obradu ili uložiš prigovor. Klijent salona svoja prava prvenstveno ostvaruje kod salona (kao rukovaoca), a možemo ga uputiti salonu ako se obrati nama. Za zahtjeve nam se javi preko „💬 Podrška&quot; u aplikaciji ili preko „✉️ Kontakt&quot; sa strane za prijavu.</p><h3>9. Sigurnost</h3><p>Primjenjujemo mjere zaštite: kriptovana veza (HTTPS), lozinke se čuvaju kao heševi, dvofaktorska zaštita za administratorski nalog, ograničen broj pokušaja prijave za radnike, provjera „da nisi robot&quot;, pravila o jačini lozinke, redovne sigurnosne kopije baze i slika dokumenata, pristup podacima po nalogu (svaki salon vidi samo svoje podatke). Nijedan sistem nije 100% siguran — ako dođe do povrede podataka, o tome ćemo obavijestiti pogođene korisnike i nadležni organ u zakonskom roku.</p><h3>10. Djeca</h3><p>Usluga je namijenjena salonima i punoljetnim licima; svjesno ne prikupljamo podatke od djece. Ako salon u evidenciju unese maloljetnog klijenta, za to je odgovoran salon.</p><h3>11. Nadzorni organ i kontakt</h3><p>Za zaštitu podataka o ličnosti u Crnoj Gori nadležna je Agencija za zaštitu podataka o ličnosti i slobodan pristup informacijama. Ako smatraš da obrada krši propise, imaš pravo da podneseš pritužbu Agenciji.</p><h3>12. Izmjene politike</h3><p>Politika se može mijenjati kad se promijeni aplikacija ili propisi. Verzija i datum su navedeni na vrhu; o bitnim izmjenama obavještavamo u aplikaciji.</p></article>
+      </div>
+      <div class="cta">
+        <a class="dugme" href="/#/registracija">Napravi nalog besplatno (30 dana)</a>
+        <a class="dugme sporedno" href="/">Otvori aplikaciju</a>
+      </div>
+    </main>
+    <footer>
+      <div class="flinkovi">
+        <a href="/">Aplikacija</a>
+        <a href="/cjenovnik">Cjenovnik</a>
+        <a href="/uslovi">Uslovi korišćenja</a>
+        <a href="/privatnost">Politika privatnosti</a>
+        <a href="/povrat">Politika povrata</a>
+        <a href="/#/demo">Demo salon</a>
+      </div>
+      <p>„BEAUTY LU" DRUŠTVO SA OGRANIČENOM ODGOVORNOŠĆU BAR · Rista Lekića d12, 85000 Bar, Crna Gora · <a href="mailto:info@salonmanager13.com">info@salonmanager13.com</a></p>
+      <p>© 2027 Salon Manager · Sva prava zadržana.</p>
+    </footer>
+  </body>
+</html>
